@@ -1,0 +1,31 @@
+GODZILLA MINUS ONE - PHONE BUILD GUIDE
+
+This is a source prototype for Minecraft Java 1.21.1 / Forge / Java 21 / GeckoLib 4.8.4.
+It is NOT a finished or tested mod JAR yet.
+
+BUILD FROM AN ANDROID PHONE USING GITHUB ACTIONS
+1. In your browser, sign in to GitHub or create an account.
+2. Create a NEW repository. Give it a name such as godzilla-minus-one-forge.
+   Set it to Public or Private; either works. Do not add a README, license, or .gitignore.
+3. Open the new repository and choose Add file > Upload files.
+4. Extract this ZIP on your phone first, then upload the CONTENTS of the extracted folder
+   (including the .github folder, build.gradle, settings.gradle, gradle.properties, and src folder).
+   Important: the .github folder may be hidden by your file manager. Make sure it is included.
+5. Commit the upload to the main branch.
+6. Open the repository's Actions tab. Select "Build Godzilla Forge Mod".
+7. Tap "Run workflow" > "Run workflow".
+8. Wait for the run to finish. A green check means the build passed; a red X means it failed.
+9. Open the successful run, scroll to Artifacts, and download
+   godzilla-minus-one-forge-1.21.1. Extract the downloaded artifact ZIP to get the .jar.
+10. Put the .jar in the mods folder of Minecraft Java 1.21.1 with Forge. Install GeckoLib
+    Forge 1.21.1 version 4.8.4 in that same mods folder too.
+
+IF IT FAILS
+Open the failed workflow run, open the "Build mod" step, and copy the first meaningful
+error plus about 20 lines around it. Share that text here. Do not share passwords, recovery
+codes, or GitHub tokens.
+
+LIMITATIONS OF THIS PROTOTYPE
+The current source has not been compiled or tested. The atomic-breath animation is present,
+but a complete damaging beam system and player controls are not implemented yet. A successful
+build only proves the source compiled; it does not prove every in-game feature works.
